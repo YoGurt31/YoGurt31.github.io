@@ -1,16 +1,113 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+# GurTech | Gurtej Singh
 
-Currently, two official plugins are available:
+My personal engineering and technology portfolio, showcasing my professional experience, technical skills, certifications, engineering projects, and personal workshop.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**Live Website:** [yogurt31.github.io](https://yogurt31.github.io/)
 
-## React Compiler
+## About
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+I am a Mechanical Engineering student at New York Institute of Technology with a minor in Physics and a background in Computer Science.
 
-## Expanding the Oxlint configuration
+My interests include mechanical design, robotics, software development, additive manufacturing, automation, and product development.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+GurTech serves as a central platform for documenting my technical journey and turning ideas into functional, real-world projects.
+
+## Technology Stack
+
+- React
+- Vite
+- JavaScript
+- Tailwind CSS
+- Motion
+- Lucide React
+- React Icons
+- GitHub Pages
+- GitHub Actions
+
+## Features
+
+- Responsive design
+- Custom visual identity and theme
+- Scroll-based animations
+- Categorized professional and educational experience
+- Technical skills showcase
+- Filterable project carousel
+- Project development status tracking
+- Professional certification library
+- Computer and workstation inventory
+- Workshop and fabrication equipment inventory
+- Modular and maintainable codebase
+
+## Project Structure
+
+```text
+src/
+├── assets/
+├── components/
+│   ├── cards/
+│   ├── equipment/
+│   ├── layout/
+│   └── ui/
+├── data/
+├── hooks/
+├── sections/
+├── styles/
+├── App.jsx
+├── index.css
+└── main.jsx
+
+public/
+├── about/
+├── certifications/
+├── experience/
+├── projects/
+└── workshop/
+```
+
+## Local Development
+
+Clone the repository:
+
+```bash
+git clone https://github.com/YoGurt31/YoGurt31.github.io.git
+cd YoGurt31.github.io
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Create a production build:
+
+```bash
+npm run build
+```
+
+Preview the production build:
+
+```bash
+npm run preview
+```
+
+## Deployment
+
+The website is hosted on GitHub Pages and automatically deployed through GitHub Actions when changes are pushed to the main branch.
+
+## Connect
+
+- [Portfolio](https://yogurt31.github.io/)
+- [LinkedIn](https://www.linkedin.com/in/gurtejsingh7121/)
+- [GitHub](https://github.com/YoGurt31)
+
+## Copyright
+
+© Gurtej Singh. All rights reserved.
