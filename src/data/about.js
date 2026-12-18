@@ -1,7 +1,7 @@
 import { Atom, Cog, GraduationCap } from "lucide-react";
 
 export const aboutMe = {
-    headshot: "/about/Headshot.png",
+    headshot: "/about/Headshot.jpg",
     resume: "/about/Resume.pdf",
     roles: [
         "Engineer",
